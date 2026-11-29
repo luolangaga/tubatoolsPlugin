@@ -11,7 +11,5 @@
   "submittedAt": "2026-06-24T11:50:39.1408488+00:00",
   "homepage": "https://gitee.com/softcnkiller",
   "file": "SoftCnKiller2.82.zip",
-  "icon": "SoftCnKiller.ico",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 6
+  "icon": "SoftCnKiller.ico"
 }

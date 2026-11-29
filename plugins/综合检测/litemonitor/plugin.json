@@ -11,7 +11,5 @@
   "submittedAt": "2026-06-21T07:28:40.6549063+00:00",
   "homepage": "https://github.com/Diorser/LiteMonitor",
   "file": "LiteMonitor_v1.3.6-win-x64.zip",
-  "icon": "favicon.ico",
-  "iconSheet": "sprites/community-2.png",
-  "iconCell": 19
+  "icon": "favicon.ico"
 }

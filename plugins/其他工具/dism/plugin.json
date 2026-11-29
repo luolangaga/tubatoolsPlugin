@@ -9,8 +9,6 @@
   "author": "luolangaga",
   "submittedAt": "2026-10-27T12:10:55.8890504+00:00",
   "icon": "19919835.png",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 1,
   "file": "Dism++10.1.1002.1B.zip",
   "archVariants": [
     {"file": "Dism++x64.exe", "arch": "x64"},

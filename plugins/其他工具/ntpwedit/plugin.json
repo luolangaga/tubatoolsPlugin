@@ -15,7 +15,5 @@
   "submittedAt": "2026-08-03T13:38:40.3347907+00:00",
   "homepage": "http://cdslow.org.ru/en/ntpwedit/",
   "file": "NTPWEdit+v0.7+GPL.zip",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 3
+  "icon": "icon.png"
 }

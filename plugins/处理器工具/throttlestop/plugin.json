@@ -11,7 +11,5 @@
   "submittedAt": "2026-08-17T17:02:50.5167239+00:00",
   "homepage": "https://www.techpowerup.com/download/techpowerup-throttlestop/",
   "file": "ThrottleStop_9.7.3.zip",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 16
+  "icon": "icon.png"
 }

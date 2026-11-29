@@ -15,7 +15,5 @@
   "submittedAt": "2026-08-21T06:05:50.0644787\u002B00:00",
   "homepage": "https://github.com/a688682024-sketch/BlueScreenQuery",
   "file": "BlueScreenQuery.zip",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 19
+  "icon": "icon.png"
 }

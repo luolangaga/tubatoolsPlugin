@@ -11,7 +11,5 @@
   "submittedAt": "2026-07-03T14:32:24.8798721+00:00",
   "homepage": "https://crystalmark.info/en/software/crystaldiskinfo/",
   "file": "CrystalDiskInfo.zip",
-  "icon": "logo-100.png",
-  "iconSheet": "sprites/community-2.png",
-  "iconCell": 5
+  "icon": "logo-100.png"
 }

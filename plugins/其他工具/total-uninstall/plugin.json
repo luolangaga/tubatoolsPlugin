@@ -14,7 +14,5 @@
   "submittedAt": "2026-08-26T12:39:14.1093809\u002B00:00",
   "homepage": "https://www.martau.com/zh-CN/",
   "file": "TotalUninstallPortable.zip",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-1.png",
-  "iconCell": 7
+  "icon": "icon.png"
 }

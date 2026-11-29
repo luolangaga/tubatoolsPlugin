@@ -15,7 +15,5 @@
   "submittedAt": "2026-08-22T04:43:43.3577634\u002B00:00",
   "homepage": "https://www.bandisoft.com/bandizip/",
   "downloadUrl": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-2.png",
-  "iconCell": 7
+  "icon": "icon.png"
 }

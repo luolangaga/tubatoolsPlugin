@@ -13,7 +13,5 @@
   "submittedAt": "2026-10-01T07:01:05.3730274+00:00",
   "homepage": "https://www.nirsoft.net/utils/openwithview.html",
   "file": "OpenWithView（文件打开方式管理器）.zip",
-  "icon": "icon.png",
-  "iconSheet": "sprites/community-2.png",
-  "iconCell": 12
+  "icon": "icon.png"
 }
