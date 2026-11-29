@@ -4,11 +4,16 @@
   "version": "1.0",
   "description": "官网介绍（机翻）：自定义分辨率工具（Custom Resolution Utility，CRU）是一个可以让你更改显示器分辨率设置的工具。它可以显示你的屏幕分辨率设置情况，并允许你添加新的分辨率、删除未使用的分辨率，以及更改像 FreeSync 这样的设置。它在 AMD 和 NVIDIA 显卡上都能很好地工作。\r上传者补充：其实算是一个能更加细致的读取显示器参数的工具，是我查找显示器3.5mm接口音频规格的时候通过AI找到的一款软件，按照AI的说法是可以比AIDA64读到的信息更多，可以给朋友们用一下看看",
   "category": "显示器工具",
-  "tags": ["显示器", "分辨率", "显卡"],
+  "tags": [
+    "显示器",
+    "分辨率",
+    "显卡"
+  ],
   "launchTarget": "download",
   "author": "NickSheeran",
   "submittedAt": "2026-10-26T10:20:00.4213682+00:00",
   "icon": "cropped-custom-resolution-utility-logo.png",
   "downloadUrl": "https://customresolutionutility.dev/download/",
-  "publisher": "ToastyX"
+  "publisher": "ToastyX",
+  "homepage": "https://customresolutionutility.dev/"
 }

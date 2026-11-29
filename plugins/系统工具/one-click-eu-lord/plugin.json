@@ -4,11 +4,16 @@
   "version": "2.01",
   "description": "把一台普通安装的 Windows 11，变成享有爱尔兰（欧盟＋EEA）待遇的机器 —— 只收好处，不收损失，而且更新之后也不会被刷回去。",
   "category": "系统工具",
-  "tags": ["系统优化", "地区设置", "Windows 11"],
+  "tags": [
+    "系统优化",
+    "地区设置",
+    "Windows 11"
+  ],
   "launchTarget": "one-click-eu-lord",
   "author": "Lz0727",
   "submittedAt": "2026-10-31T13:20:44.1603965+00:00",
   "publisher": "PZW152",
   "homepage": "https://github.com/PZW152/one-click-eu-lord",
-  "downloadUrl": "https://github.com/PZW152/one-click-eu-lord"
+  "downloadUrl": "https://github.com/PZW152/one-click-eu-lord",
+  "icon": "favicon.ico"
 }

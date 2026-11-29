@@ -4,11 +4,15 @@
   "version": "1.0",
   "description": "查看和修改 Windows 隐藏电源设置的工具。它可以让你调整系统默认不可见的高级电源选项，从而更精准地控制 CPU 频率、硬盘休眠、屏幕亮度、网络电源策略等。",
   "category": "系统工具",
-  "publisher": null,
-  "tags": ["电源设置", "系统工具"],
+  "publisher": "mbk1969",
+  "tags": [
+    "电源设置",
+    "系统工具"
+  ],
   "launchTarget": "PowerSettingsExplorer.exe",
   "author": "jinsexinfeng",
   "submittedAt": "2026-06-24T11:39:40.8914617+00:00",
   "homepage": null,
-  "file": "PowerSettingsExplorer.zip"
+  "file": "PowerSettingsExplorer.zip",
+  "icon": "favicon.ico"
 }

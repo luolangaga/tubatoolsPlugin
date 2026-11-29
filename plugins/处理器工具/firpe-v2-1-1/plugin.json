@@ -4,11 +4,15 @@
   "version": "1.0",
   "description": "Windows上很好用的PE",
   "category": "处理器工具",
-  "publisher": null,
-  "tags": ["PE启动盘", "系统维护"],
+  "publisher": "luolangaga",
+  "tags": [
+    "PE启动盘",
+    "系统维护"
+  ],
   "launchTarget": "FirPE-V2.1.1.exe",
   "author": "luolangaga",
   "submittedAt": "2026-09-04T17:49:22.5857446+00:00",
   "homepage": "https://gitcode.com/luolangaga/firpe",
-  "downloadUrl": "https://gitcode.com/luolangaga/firpe/releases/download/2.1.1/FirPE-V2.1.1.zip"
+  "downloadUrl": "https://gitcode.com/luolangaga/firpe/releases/download/2.1.1/FirPE-V2.1.1.zip",
+  "icon": "favicon.ico"
 }

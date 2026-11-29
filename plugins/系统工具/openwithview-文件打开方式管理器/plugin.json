@@ -5,10 +5,13 @@
   "description": "用于显示在 Windows 操作系统的“打开方式”对话框里的所有可用应用程序列表的小实用程序，它可以让您轻易地启用/禁用列表中的程序。当程序被禁用后，它将不会在“打开方式”对话框的“其它程序”位置显示。该实用程序在当您的“打开方式”显示了太多的程序并且您想要移除您不经常的使用的程序很有用。\r\r例如：可以在 Windows 11 操作系统上启用旧版记事本，可以通过联合 系统设置：应用>高级应用设置>应用执行别名  中关闭 记事本（notepad.exe），并在此程序中 OpenWithView  左上角的绿色按钮 用以 启用选定项目 notepad.exe（记事本），以实现 在保留新版记事本的情况下 同时启用并应用旧版记事本共存的应用场景",
   "category": "系统工具",
   "publisher": "Nirsoft",
-  "tags": ["右键文件打开方式管理器"],
+  "tags": [
+    "右键文件打开方式管理器"
+  ],
   "launchTarget": "OpenWithView.exe",
   "author": "Times-666",
   "submittedAt": "2026-10-01T07:01:05.3730274+00:00",
   "homepage": "https://www.nirsoft.net/utils/openwithview.html",
-  "file": "OpenWithView（文件打开方式管理器）.zip"
+  "file": "OpenWithView（文件打开方式管理器）.zip",
+  "icon": "favicon.ico"
 }

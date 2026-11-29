@@ -5,10 +5,15 @@
   "description": "Windows / Office 本地 KMS 激活工具；可能被安全软件归类为 PUA",
   "category": "系统工具",
   "publisher": "zbezj",
-  "tags": ["激活工具", "KMS", "系统工具"],
+  "tags": [
+    "激活工具",
+    "KMS",
+    "系统工具"
+  ],
   "launchTarget": "HEU_KMS_Activator_v64.0.0.exe",
   "author": "Primerusse",
   "submittedAt": "2026-09-06T13:29:49.9511639+00:00",
   "homepage": "https://github.com/zbezj/HEU_KMS_Activator",
-  "file": "HEU_KMS_Activator_v64.0.0.zip"
+  "file": "HEU_KMS_Activator_v64.0.0.zip",
+  "icon": "favicon.ico"
 }
