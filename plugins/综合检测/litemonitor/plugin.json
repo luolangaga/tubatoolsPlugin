@@ -2,7 +2,7 @@
   "id": "litemonitor",
   "name": "LiteMonitor",
   "version": "1.3.6",
-  "description": "这是一个开源的硬件监控软件！",
+  "description": "开源的轻量硬件监控工具，实时显示 CPU、显卡、内存与硬盘的温度、占用和频率，可悬浮于桌面或任务栏。",
   "category": "综合检测",
   "publisher": "Diorser",
   "tags": ["硬件监控", "FPS", "游戏"],

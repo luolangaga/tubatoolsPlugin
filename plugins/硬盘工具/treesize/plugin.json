@@ -2,7 +2,7 @@
   "id": "treesize",
   "name": "treesize",
   "version": "1.0",
-  "description": "用途：指定盘符，快速以图形列表形式扫描并显示文件占用大小\r注：网站延迟有点高，可能要用到加速器(跟github一样，看你运气)",
+  "description": "以树状图与列表快速统计磁盘和文件夹的占用情况，帮你定位大文件与大目录，支持扫描结果导出与资源管理器右键集成。",
   "category": "硬盘工具",
   "tags": ["磁盘占用", "文件扫描", "硬盘工具"],
   "launchTarget": "treesize",
@@ -10,6 +10,6 @@
   "submittedAt": "2026-10-17T07:29:47.5400933+00:00",
   "publisher": "JamSoftware",
   "homepage": "https://www.jam-software.com/",
-  "icon": "TreeSizeFree44.png",
+  "icon": "icon.png",
   "downloadUrl": "https://www.jam-software.com/treesize"
 }

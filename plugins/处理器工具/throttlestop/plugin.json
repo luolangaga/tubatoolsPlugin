@@ -2,7 +2,7 @@
   "id": "throttlestop",
   "name": "ThrottleStop",
   "version": "1.0",
-  "description": "这是throttlestop ",
+  "description": "笔记本 CPU 调校工具，可调整倍频、电压与功耗墙，关闭 BD PROCHOT 与降频限制，用于降压降温、释放性能。",
   "category": "处理器工具",
   "publisher": "TechPowerUp",
   "tags": ["CPU", "降频", "电源管理"],
@@ -11,5 +11,5 @@
   "submittedAt": "2026-08-17T17:02:50.5167239+00:00",
   "homepage": "https://www.techpowerup.com/download/techpowerup-throttlestop/",
   "file": "ThrottleStop_9.7.3.zip",
-  "icon": "logo.png"
+  "icon": "icon.png"
 }

@@ -2,7 +2,7 @@
   "id": "total-uninstall",
   "name": "Total Uninstall",
   "version": "7.6.2.367",
-  "description": "\u4E00\u4E2A\u975E\u5E38NB\u7684\u5378\u8F7D\u8F6F\u4EF6",
+  "description": "监控软件安装过程并记录其写入的文件与注册表项，卸载时彻底清除残留；也支持批量卸载与便携使用。",
   "category": "\u5176\u4ED6\u5DE5\u5177",
   "publisher": "Gavrila Martau.",
   "tags": [
@@ -14,5 +14,5 @@
   "submittedAt": "2026-08-26T12:39:14.1093809\u002B00:00",
   "homepage": "https://www.martau.com/zh-CN/",
   "file": "TotalUninstallPortable.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

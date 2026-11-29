@@ -2,7 +2,7 @@
   "id": "dism",
   "name": "DISM++",
   "version": "1.0",
-  "description": "DISM++",
+  "description": "轻量级 Windows 系统维护工具，支持系统清理、更新管理与 WIM / ESD 镜像挂载编辑，绿色免安装、开箱即用。",
   "category": "其他工具",
   "tags": ["系统清理", "镜像管理", "系统优化"],
   "launchTarget": "Dism++x64.exe",

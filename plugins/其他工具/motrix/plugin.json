@@ -2,7 +2,7 @@
   "id": "motrix",
   "name": "Motrix",
   "version": "2.3.0",
-  "description": "开源的下载工具\r现代、简洁且功能强大的跨平台全能下载管理器，支持浏览器扩展，内置Aria2 下载引擎，支持 HTTP、FTP、BT种子和磁力链接等多种协议，支持命令行控制与 Skill 技能，支持通过 AI Agent 直接操控下载。\r支持最高 10 个任务同时下载，单任务最高支持 64 线程下载",
+  "description": "开源跨平台下载管理器，内置 Aria2 引擎，支持 HTTP、FTP、BT 与磁力链接，最多 10 个任务并行、单任务 64 线程，可配合浏览器扩展使用。",
   "category": "其他工具",
   "tags": [
     "下载工具",
@@ -17,5 +17,5 @@
   "publisher": "agalwood",
   "homepage": "https://motrix.app/",
   "downloadUrl": "https://dl.motrix.app/releases/Motrix-Setup-2.3.0.exe",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

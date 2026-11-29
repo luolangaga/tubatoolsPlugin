@@ -2,7 +2,7 @@
   "id": "fancontrol",
   "name": "FanControl",
   "version": "1.0",
-  "description": "一款开源的台式机专用的风扇控制器。",
+  "description": "开源的风扇控制工具，可读取主板与显卡的温度传感器，按自定义曲线调节风扇转速并设置联动规则。",
   "category": "游戏工具",
   "publisher": "Rem0o",
   "tags": ["风扇控制", "硬件监控"],
@@ -11,5 +11,5 @@
   "submittedAt": "2026-06-22T09:42:03.7020076+00:00",
   "homepage": "https://github.com/Rem0o/FanControl.Releases",
   "file": "FanControl_270_net_4_8.zip",
-  "icon": "14118956.jpg"
+  "icon": "icon.png"
 }

@@ -2,7 +2,7 @@
   "id": "ntpwedit",
   "name": "NTPWEdit",
   "version": "0.7",
-  "description": "NTPWEdit 是适用于基于 Windows NT 系统的密码编辑器 （如Windows 2000、XP、Vista、7、8、10），它可以更改或移除密码 本地系统账户。这个程序无法解密密码，或者 更改域名、Active Directory 或 Microsoft 账户密码。\r\rNTPWEdit 通过直接修改文件 C：\\WINDOWS\\SYSTEM32\\CONFIG\\SAM 来更改密码。运行时，操作系统 会阻止对该文件的任何访问，因此密码编辑器必须在 又是一份Windows副本。",
+  "description": "离线修改 Windows 本地账户密码的小工具：在 PE 或另一套系统中直接编辑 SAM 文件，可更改或清除本地账户密码，不支持域账户与 Microsoft 账户。",
   "category": "其他工具",
   "publisher": "Vadim Druzhin",
   "tags": [
@@ -15,5 +15,5 @@
   "submittedAt": "2026-08-03T13:38:40.3347907+00:00",
   "homepage": "http://cdslow.org.ru/en/ntpwedit/",
   "file": "NTPWEdit+v0.7+GPL.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

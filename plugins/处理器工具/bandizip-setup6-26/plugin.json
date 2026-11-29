@@ -2,7 +2,7 @@
   "id": "bandizip-setup6-26",
   "name": "BANDIZIP-SETUP6.26",
   "version": "6.26",
-  "description": "原版原包，最后一版不需要自动更新的bandizip",
+  "description": "Bandizip 6.26 官方安装包原版，是最后一个不带自动更新检查的版本，适合不想被升级打扰的用户。",
   "category": "处理器工具",
   "publisher": "HoshimoriNemu",
   "tags": [
@@ -15,5 +15,5 @@
   "submittedAt": "2026-09-08T06:41:16.9156998+00:00",
   "homepage": "https://www.bandisoft.com/bandizip/",
   "file": "BANDIZIP-SETUP6.26.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

@@ -2,7 +2,7 @@
   "id": "360驱动大师纯净版",
   "name": "360驱动大师纯净版",
   "version": "1.0",
-  "description": "这是360驱动大师没有广告的版本",
+  "description": "360 驱动大师的去广告版本，保留驱动检测、一键安装、备份还原等核心功能，安装过程中不弹广告、不捆绑其他软件。",
   "category": "其他工具",
   "publisher": "360安全中心",
   "tags": [
@@ -14,5 +14,5 @@
   "submittedAt": "2026-09-04T16:56:10.8147722+00:00",
   "homepage": "https://driver.360.cn/",
   "file": "360驱动大师纯净版-2.0.0.2050--色单文件.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

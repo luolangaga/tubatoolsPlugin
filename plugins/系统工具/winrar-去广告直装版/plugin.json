@@ -2,7 +2,7 @@
   "id": "winrar-去广告直装版",
   "name": "WINRAR 去广告直装版",
   "version": "7.20",
-  "description": "强大的压缩文件管理器，内置key免授权，去广告，直装版",
+  "description": "WinRAR 去广告直装版，内置授权文件免激活、去除广告弹窗，安装即用，支持 RAR / ZIP 等格式的压缩与解压。",
   "category": "系统工具",
   "publisher": "win.rar GmbH",
   "tags": ["压缩"],
@@ -11,5 +11,5 @@
   "submittedAt": "2026-08-31T10:00:12.4378738+00:00",
   "homepage": "https://www.win-rar.com/",
   "file": "winrar-x64-720sc.zip",
-  "icon": "12.ico"
+  "icon": "icon.png"
 }

@@ -2,7 +2,7 @@
   "id": "迅雷thunder-9-1-49160-极限精简融合版",
   "name": "迅雷Thunder 9.1.49160 极限精简融合版",
   "version": "1.0",
-  "description": "迅雷精简免安装版本",
+  "description": "迅雷 9 的极限精简版，去掉广告、插件与多余组件，保留下载核心功能，压缩包解压即用、无需安装。",
   "category": "处理器工具",
   "publisher": "迅雷",
   "tags": [
@@ -13,5 +13,5 @@
   "submittedAt": "2026-09-04T16:58:08.2117271+00:00",
   "homepage": "https://www.xunlei.com/",
   "file": "迅雷Thunder精简版.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

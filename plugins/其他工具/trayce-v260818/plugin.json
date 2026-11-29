@@ -2,7 +2,7 @@
   "id": "trayce-v260818",
   "name": "trayce-v260818",
   "version": "1.0.1",
-  "description": "Trayce — 一款轻量级、无管理员的 Windows 11 工具，用于查看和清理用户注册表中过期的通知区（托盘）图标记录。采用Wails v2、Vue 3和Naive UI构建。离线优先：扫描HKCU\\控制面板\\NotifyIconSettings，删除前自动备份，支持撤销，且绝不触碰HKLM或你的文件。",
+  "description": "免管理员的 Windows 11 小工具，用于查看并清理通知区域（托盘）中已失效的图标记录，删除前自动备份、支持撤销，不触碰 HKLM 与用户文件。",
   "category": "其他工具",
   "publisher": "KaiZhou554",
   "tags": [
@@ -15,5 +15,5 @@
   "submittedAt": "2026-09-18T16:14:40.9201894+00:00",
   "homepage": "https://github.com/KaiZhou554/trayce",
   "file": "trayce-v260818.zip",
-  "icon": "favicon.ico"
+  "icon": "icon.png"
 }

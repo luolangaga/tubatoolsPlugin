@@ -2,7 +2,7 @@
   "id": "firpe-v2-1-1",
   "name": "FirPE-V2.1.1",
   "version": "1.0",
-  "description": "Windows上很好用的PE",
+  "description": "基于 WinPE 的可启动维护系统，集成装机、分区与修复工具，支持 UEFI / BIOS 双启动，可用于重装系统与数据救援。",
   "category": "处理器工具",
   "publisher": "luolangaga",
   "tags": [
