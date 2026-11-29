@@ -1,14 +1,14 @@
 {
-  "id": "\u8FC5\u96F7thunder-9-1-49160-\u6781\u9650\u7CBE\u7B80\u878D\u5408\u7248",
-  "name": "\u8FC5\u96F7Thunder 9.1.49160 \u6781\u9650\u7CBE\u7B80\u878D\u5408\u7248",
+  "id": "迅雷thunder-9-1-49160-极限精简融合版",
+  "name": "迅雷Thunder 9.1.49160 极限精简融合版",
   "version": "1.0",
-  "description": "\u8FC5\u96F7\u7CBE\u7B80\u514D\u5B89\u88C5\u7248\u672C",
-  "category": "\u5904\u7406\u5668\u5DE5\u5177",
-  "publisher": null,
-  "tags": [],
-  "launchTarget": "\u8FC5\u96F7Thunder 9.1.49160 \u6781\u9650\u7CBE\u7B80\u878D\u5408\u7248.exe",
+  "description": "迅雷精简免安装版本",
+  "category": "处理器工具",
+  "publisher": "迅雷",
+  "tags": ["下载工具"],
+  "launchTarget": "迅雷Thunder 9.1.49160 极限精简融合版.exe",
   "author": "luolangaga",
-  "submittedAt": "2026-09-04T16:58:08.2117271\u002B00:00",
-  "homepage": null,
-  "file": "\u8FC5\u96F7Thunder\u7CBE\u7B80\u7248.zip"
+  "submittedAt": "2026-09-04T16:58:08.2117271+00:00",
+  "homepage": "https://www.xunlei.com/",
+  "file": "迅雷Thunder精简版.zip"
 }
