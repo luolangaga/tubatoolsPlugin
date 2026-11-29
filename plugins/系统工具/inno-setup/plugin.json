@@ -16,5 +16,7 @@
   "submittedAt": "2026-10-03T16:10:02.3326864\u002B00:00",
   "homepage": "https://jrsoftware.org/",
   "file": "Inno Setup 7.zip",
-  "icon": "ISIDE.ico"
+  "icon": "ISIDE.ico",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 10
 }

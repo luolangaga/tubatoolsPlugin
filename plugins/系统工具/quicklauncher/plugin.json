@@ -15,5 +15,7 @@
   "submittedAt": "2026-08-03T14:54:17.0341181+00:00",
   "homepage": "https://github.com/a688682024-sketch/QuickLauncher.git",
   "file": "指令跳转快捷工具_Command jump shortcut tool.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 15
 }

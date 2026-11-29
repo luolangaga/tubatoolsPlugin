@@ -14,5 +14,7 @@
   "submittedAt": "2026-09-04T16:56:10.8147722+00:00",
   "homepage": "https://driver.360.cn/",
   "file": "360驱动大师纯净版-2.0.0.2050--色单文件.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 0
 }

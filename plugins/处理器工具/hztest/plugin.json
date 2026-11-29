@@ -16,5 +16,7 @@
   "submittedAt": "2026-11-18T12:02:32.3217171+00:00",
   "publisher": "huzibbs",
   "file": "HzTest.zip",
-  "icon": "favicon.ico"
+  "icon": "favicon.ico",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 13
 }

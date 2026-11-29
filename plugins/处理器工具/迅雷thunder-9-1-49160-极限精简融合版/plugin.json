@@ -13,5 +13,7 @@
   "submittedAt": "2026-09-04T16:58:08.2117271+00:00",
   "homepage": "https://www.xunlei.com/",
   "file": "迅雷Thunder精简版.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 17
 }

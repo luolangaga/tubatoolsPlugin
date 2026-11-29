@@ -14,5 +14,7 @@
   "submittedAt": "2026-09-04T17:49:22.5857446+00:00",
   "homepage": "https://gitcode.com/luolangaga/firpe",
   "downloadUrl": "https://gitcode.com/luolangaga/firpe/releases/download/2.1.1/FirPE-V2.1.1.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 12
 }

@@ -15,5 +15,7 @@
   "submittedAt": "2026-09-06T13:29:49.9511639+00:00",
   "homepage": "https://github.com/zbezj/HEU_KMS_Activator",
   "file": "HEU_KMS_Activator_v64.0.0.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 9
 }

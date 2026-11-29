@@ -15,5 +15,7 @@
   "file": "HEU_KMS_Activator.zip",
   "publisher": "zbezj",
   "homepage": "https://github.com/zbezj/HEU_KMS_Activator",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 8
 }

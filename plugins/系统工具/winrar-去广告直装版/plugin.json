@@ -11,5 +11,7 @@
   "submittedAt": "2026-08-31T10:00:12.4378738+00:00",
   "homepage": "https://www.win-rar.com/",
   "file": "winrar-x64-720sc.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 18
 }

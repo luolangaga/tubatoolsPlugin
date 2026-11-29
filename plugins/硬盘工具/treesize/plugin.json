@@ -11,5 +11,7 @@
   "publisher": "JamSoftware",
   "homepage": "https://www.jam-software.com/",
   "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 6,
   "downloadUrl": "https://www.jam-software.com/treesize"
 }

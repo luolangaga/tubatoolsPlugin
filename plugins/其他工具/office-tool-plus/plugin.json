@@ -13,5 +13,7 @@
   "submittedAt": "2026-08-31T09:50:19.4641659\u002B00:00",
   "homepage": "https://otp.landian.vip/zh-cn/",
   "downloadUrl": "https://mirror.nju.edu.cn/github-release/YerongAI/Office-Tool/Office%20Tool%20Plus%20v11.6.6.0/Office_Tool_with_runtime_v11.6.6.0_x64.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 4
 }

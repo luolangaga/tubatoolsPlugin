@@ -14,5 +14,7 @@
   "submittedAt": "2026-06-24T11:39:40.8914617+00:00",
   "homepage": null,
   "file": "PowerSettingsExplorer.zip",
-  "icon": "favicon.ico"
+  "icon": "favicon.ico",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 13
 }

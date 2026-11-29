@@ -16,5 +16,7 @@
   "submittedAt": "2026-10-03T16:24:50.6142755\u002B00:00",
   "homepage": "https://windhawk.net/",
   "downloadUrl": "https://ramensoftware.com/downloads/windhawk_setup.exe",
-  "icon": "windhawk.ico"
+  "icon": "windhawk.ico",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 17
 }

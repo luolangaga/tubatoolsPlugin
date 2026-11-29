@@ -17,5 +17,7 @@
   "publisher": "agalwood",
   "homepage": "https://motrix.app/",
   "downloadUrl": "https://dl.motrix.app/releases/Motrix-Setup-2.3.0.exe",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 2
 }

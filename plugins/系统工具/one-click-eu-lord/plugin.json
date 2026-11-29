@@ -15,5 +15,7 @@
   "publisher": "PZW152",
   "homepage": "https://github.com/PZW152/one-click-eu-lord",
   "downloadUrl": "https://github.com/PZW152/one-click-eu-lord",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 11
 }

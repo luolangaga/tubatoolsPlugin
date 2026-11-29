@@ -16,5 +16,7 @@
   "submittedAt": "2026-08-15T07:19:13.9428418\u002B00:00",
   "homepage": "https://www.nexbox.top/",
   "downloadUrl": "https://gitcode.com/MuLiuSaMa/nexbox/releases/download/v7.9.0/NexBox_7.9.0_Windows_x86_64.exe",
-  "icon": "NexBoxB.png"
+  "icon": "NexBoxB.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 3
 }

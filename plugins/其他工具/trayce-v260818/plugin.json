@@ -15,5 +15,7 @@
   "submittedAt": "2026-09-18T16:14:40.9201894+00:00",
   "homepage": "https://github.com/KaiZhou554/trayce",
   "file": "trayce-v260818.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 8
 }

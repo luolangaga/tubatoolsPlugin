@@ -15,5 +15,7 @@
   "submittedAt": "2026-09-21T13:54:20.7846842\u002B00:00",
   "homepage": "https://patrickmn.com/projects/cpuburn/",
   "file": "cpuburn-1.0.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-1.png",
+  "iconCell": 11
 }

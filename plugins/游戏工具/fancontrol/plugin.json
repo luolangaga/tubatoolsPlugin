@@ -11,5 +11,7 @@
   "submittedAt": "2026-06-22T09:42:03.7020076+00:00",
   "homepage": "https://github.com/Rem0o/FanControl.Releases",
   "file": "FanControl_270_net_4_8.zip",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "iconSheet": "sprites/community-2.png",
+  "iconCell": 2
 }

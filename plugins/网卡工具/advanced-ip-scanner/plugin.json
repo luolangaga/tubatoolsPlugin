@@ -11,5 +11,7 @@
   "submittedAt": "2026-06-23T15:41:03.9962505+00:00",
   "homepage": "https://www.advanced-ip-scanner.com/",
   "file": "Advanced_IP_Scanner_2.5.4594.1.zip",
-  "icon": "Advanced_IP_Scanner.jpg"
+  "icon": "Advanced_IP_Scanner.jpg",
+  "iconSheet": "sprites/community-3.png",
+  "iconCell": 0
 }
