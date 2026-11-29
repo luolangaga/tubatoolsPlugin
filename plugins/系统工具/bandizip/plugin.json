@@ -2,7 +2,7 @@
   "id": "bandizip",
   "name": "Bandizip",
   "version": "7.46",
-  "description": "免费的多格式压缩软件，支持 ZIP、7Z、RAR 等 40 余种格式；本包为官方便携原版，解压即用，无第三方捆绑。",
+  "description": "免费的多格式压缩软件，支持 ZIP、7Z、RAR 等 40 余种格式，个人与商用均免费；本包为 Bandisoft 官方标准版原版安装包，无第三方捆绑，标准版自带官网广告。",
   "category": "\u7CFB\u7EDF\u5DE5\u5177",
   "publisher": "Bandisoft International Inc.",
   "tags": [
@@ -15,5 +15,5 @@
   "submittedAt": "2026-08-22T04:43:43.3577634\u002B00:00",
   "homepage": "https://www.bandisoft.com/bandizip/",
   "downloadUrl": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
-  "icon": "Bandizip.ico"
+  "icon": "icon.png"
 }
