@@ -1,0 +1,16 @@
+{
+  "id": "procexp",
+  "name": "procexp",
+  "version": "1.0",
+  "description": "",
+  "category": "\u5904\u7406\u5668\u5DE5\u5177",
+  "tags": [],
+  "author": "luolangaga",
+  "submittedAt": "2026-12-02T05:33:28.2284319\u002B00:00",
+  "icon": "procexp.png",
+  "file": "ProcessExplorer.zip",
+  "launch": {
+    "x64": "procexp64.exe",
+    "x86": "procexp.exe"
+  }
+}
