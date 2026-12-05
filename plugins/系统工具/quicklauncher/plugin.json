@@ -2,17 +2,18 @@
   "id": "quicklauncher",
   "name": "QuickLauncher",
   "version": "1.0",
-  "description": "Windows \u7CFB\u7EDF\u5FEB\u6377\u6307\u4EE4\u542F\u52A8\u5668\uFF0C63\u4E2A\u529F\u80FD\uFF0C\u9ED1\u5E95\u7EFF\u5B57\u754C\u9762\u3002\r\u5355\u4F53 exe \u514D\u5B89\u88C5\uFF0C\u8C03\u8D77 cmd/cpl/msc/\u5FEB\u6377\u529F\u80FD\uFF0C\u8986\u76D6\u7CFB\u7EDF\u4FE1\u606F\u3001\u7F51\u7EDC\u3001\u7535\u6E90\u3001\u8D26\u6237\u7B49\u5165\u53E3\u3002\rAI\u8F85\u52A9\u5F00\u53D1\uFF0CMIT\u534F\u8BAE\uFF0C\u542B\u4F7F\u7528\u8BF4\u660E\u4E0E\u514D\u8D23\u58F0\u660E\uFF0C\u4E0D\u8054\u7F51\u4E0D\u5199\u6CE8\u518C\u8868\u3002\r\u9996\u6B21\u8FD0\u884C\u90E8\u5206\u529F\u80FD\u9700\u7BA1\u7406\u5458\u6743\u9650\uFF08\u5982\u4FEE\u6539\u7535\u6E90\u8BA1\u5212\u3001\u5237\u65B0\u7EC4\u7B56\u7565\uFF09\uFF1B\u7EAF\u672C\u5730\u542F\u52A8\u5668\uFF0C\u4E0D\u6D89\u53CA\u5BC6\u7801\u4FEE\u6539\u4E0E\u7CFB\u7EDF\u6587\u4EF6\u5199\u5165\uFF0C\u65E0\u79BB\u7EBF\u9650\u5236\u3002\r",
-  "category": "\u7CFB\u7EDF\u5DE5\u5177",
+  "description": "单文件绿色启动器，内置 60 多个系统快捷入口（命令行、控制面板、服务、电源计划等），黑底绿字界面，不联网、不写注册表。",
+  "category": "系统工具",
   "publisher": "a688682024-sketch",
   "tags": [
-    "\u5FEB\u6377\u542F\u52A8",
-    "\u6548\u7387",
-    "AI\u8F85\u52A9"
+    "快捷启动",
+    "效率",
+    "AI辅助"
   ],
   "launchTarget": "QuickLauncher.exe",
   "author": "a688682024-sketch",
-  "submittedAt": "2026-08-03T14:54:17.0341181\u002B00:00",
+  "submittedAt": "2026-08-03T14:54:17.0341181+00:00",
   "homepage": "https://github.com/a688682024-sketch/QuickLauncher.git",
-  "file": "\u6307\u4EE4\u8DF3\u8F6C\u5FEB\u6377\u5DE5\u5177_Command jump shortcut tool.zip"
+  "file": "指令跳转快捷工具_Command jump shortcut tool.zip",
+  "icon": "icon.png"
 }

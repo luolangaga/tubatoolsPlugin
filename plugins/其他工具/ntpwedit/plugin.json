@@ -2,17 +2,18 @@
   "id": "ntpwedit",
   "name": "NTPWEdit",
   "version": "0.7",
-  "description": "NTPWEdit \u662F\u9002\u7528\u4E8E\u57FA\u4E8E Windows NT \u7CFB\u7EDF\u7684\u5BC6\u7801\u7F16\u8F91\u5668 \uFF08\u5982Windows 2000\u3001XP\u3001Vista\u30017\u30018\u300110\uFF09\uFF0C\u5B83\u53EF\u4EE5\u66F4\u6539\u6216\u79FB\u9664\u5BC6\u7801 \u672C\u5730\u7CFB\u7EDF\u8D26\u6237\u3002\u8FD9\u4E2A\u7A0B\u5E8F\u65E0\u6CD5\u89E3\u5BC6\u5BC6\u7801\uFF0C\u6216\u8005 \u66F4\u6539\u57DF\u540D\u3001Active Directory \u6216 Microsoft \u8D26\u6237\u5BC6\u7801\u3002\r\rNTPWEdit \u901A\u8FC7\u76F4\u63A5\u4FEE\u6539\u6587\u4EF6 C\uFF1A\\WINDOWS\\SYSTEM32\\CONFIG\\SAM \u6765\u66F4\u6539\u5BC6\u7801\u3002\u8FD0\u884C\u65F6\uFF0C\u64CD\u4F5C\u7CFB\u7EDF \u4F1A\u963B\u6B62\u5BF9\u8BE5\u6587\u4EF6\u7684\u4EFB\u4F55\u8BBF\u95EE\uFF0C\u56E0\u6B64\u5BC6\u7801\u7F16\u8F91\u5668\u5FC5\u987B\u5728 \u53C8\u662F\u4E00\u4EFDWindows\u526F\u672C\u3002",
-  "category": "\u5176\u4ED6\u5DE5\u5177",
+  "description": "离线修改 Windows 本地账户密码的小工具：在 PE 或另一套系统中直接编辑 SAM 文件，可更改或清除本地账户密码，不支持域账户与 Microsoft 账户。",
+  "category": "其他工具",
   "publisher": "Vadim Druzhin",
   "tags": [
     "SAM",
-    "\u5BC6\u7801\u91CD\u7F6E",
-    "\u79BB\u7EBF\u7F16\u8F91"
+    "密码重置",
+    "离线编辑"
   ],
   "launchTarget": "ntpwedit.exe",
   "author": "a688682024-sketch",
-  "submittedAt": "2026-08-03T13:38:40.3347907\u002B00:00",
+  "submittedAt": "2026-08-03T13:38:40.3347907+00:00",
   "homepage": "http://cdslow.org.ru/en/ntpwedit/",
-  "file": "NTPWEdit\u002Bv0.7\u002BGPL.zip"
+  "file": "NTPWEdit+v0.7+GPL.zip",
+  "icon": "icon.png"
 }

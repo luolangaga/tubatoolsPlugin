@@ -2,7 +2,7 @@
   "id": "windows\u5171\u4EAB\u6253\u5370\u673A\u62A5\u9519\u4FEE\u590D\u5DE5\u5177",
   "name": "Windows\u5171\u4EAB\u6253\u5370\u673A\u62A5\u9519\u4FEE\u590D\u5DE5\u5177",
   "version": "1.0",
-  "description": "\u5DE5\u5177\u6574\u5408\u5171\u4EAB\u6253\u5370\u673A\u5168\u573A\u666F\u7684\u6545\u969C\u6392\u67E5\u4E0E\u4FEE\u590D\u65B9\u6848",
+  "description": "针对 Windows 共享打印机常见报错的修复工具，覆盖 0x0000011b、RPC 连接失败、驱动冲突等场景，一键完成排查与修复。",
   "category": "\u5176\u4ED6\u5DE5\u5177",
   "publisher": "Thebzk",
   "tags": [
@@ -13,5 +13,5 @@
   "submittedAt": "2026-06-24T11:49:00.6752953\u002B00:00",
   "homepage": "https://www.52pojie.cn/thread-2106335-1-1.html",
   "file": "Windows\u5171\u4EAB\u6253\u5370\u673A\u62A5\u9519\u4FEE\u590D\u5DE5\u5177.zip",
-  "icon": "Windows\u5171\u4EAB\u6253\u5370\u673A\u62A5\u9519\u4FEE\u590D\u5DE5\u5177.ico"
+  "icon": "icon.png"
 }

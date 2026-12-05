@@ -1,0 +1,17 @@
+{
+  "id": "openwithview-文件打开方式管理器",
+  "name": "OpenWithView（文件打开方式管理器）",
+  "version": "1.11",
+  "description": "管理「打开方式」列表中的程序：可启用或禁用条目，被禁用的程序不再出现在「其他程序」里，适合清理冗余项。",
+  "category": "系统工具",
+  "publisher": "Nirsoft",
+  "tags": [
+    "右键文件打开方式管理器"
+  ],
+  "launchTarget": "OpenWithView.exe",
+  "author": "Times-666",
+  "submittedAt": "2026-10-01T07:01:05.3730274+00:00",
+  "homepage": "https://www.nirsoft.net/utils/openwithview.html",
+  "file": "OpenWithView（文件打开方式管理器）.zip",
+  "icon": "icon.png"
+}

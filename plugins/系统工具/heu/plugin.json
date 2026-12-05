@@ -1,0 +1,19 @@
+{
+  "id": "heu",
+  "name": "HEU",
+  "version": "1.0",
+  "description": "HEU KMS Activator 是简洁高效的 Windows / Office 本地激活工具，支持 KMS、KMS38、数字许可证等多种激活方式，可离线使用。",
+  "category": "系统工具",
+  "tags": [
+    "激活工具",
+    "KMS",
+    "系统工具"
+  ],
+  "launchTarget": "HEU_KMS_Activator.exe",
+  "author": "Chenherr",
+  "submittedAt": "2026-11-07T04:31:27.8427694+00:00",
+  "file": "HEU_KMS_Activator.zip",
+  "publisher": "zbezj",
+  "homepage": "https://github.com/zbezj/HEU_KMS_Activator",
+  "icon": "icon.png"
+}

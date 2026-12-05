@@ -2,13 +2,16 @@
   "id": "smudebugtool",
   "name": "SMUDebugTool",
   "version": "1.0",
-  "description": "",
-  "category": "\u5904\u7406\u5668\u5DE5\u5177",
-  "publisher": null,
-  "tags": [],
+  "description": "AMD Ryzen SMU 调试工具，支持读取和写入 SMU、PCI、CPUID、MSR 与电源表，可用于 PBO 和 Curve Optimizer 调优。",
+  "category": "处理器工具",
+  "publisher": "irusanov",
+  "tags": [
+    "调试工具"
+  ],
   "launchTarget": "SMUDebugTool.exe",
   "author": "Chiuu1118",
-  "submittedAt": "2026-07-22T12:41:43.4589398\u002B00:00",
-  "homepage": null,
-  "file": "SMUDebugTool_v1.40.zip"
+  "submittedAt": "2026-07-22T12:41:43.4589398+00:00",
+  "homepage": "https://github.com/irusanov/SMUDebugTool",
+  "file": "SMUDebugTool_v1.40.zip",
+  "icon": "icon.png"
 }

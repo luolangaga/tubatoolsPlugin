@@ -1,0 +1,20 @@
+{
+  "id": "hztest",
+  "name": "HzTest",
+  "version": "1.0",
+  "description": "HzTest 是纯 Go 编写、无 CGO 和第三方依赖的磁盘真实容量检测工具，用于识别 U 盘、SSD、HDD 的虚标容量和扩容盘；支持真实写入与回读校验、主控芯片识别和介质颗粒类型判断。",
+  "category": "处理器工具",
+  "tags": [
+    "硬盘",
+    "USB",
+    "SSD",
+    "芯片检测",
+    "磁盘"
+  ],
+  "launchTarget": "HzTest.exe",
+  "author": "huzibbs",
+  "submittedAt": "2026-11-18T12:02:32.3217171+00:00",
+  "publisher": "huzibbs",
+  "file": "HzTest.zip",
+  "icon": "favicon.ico"
+}

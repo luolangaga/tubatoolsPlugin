@@ -1,0 +1,15 @@
+{
+  "id": "treesize",
+  "name": "treesize",
+  "version": "1.0",
+  "description": "以树状图与列表快速统计磁盘和文件夹的占用情况，帮你定位大文件与大目录，支持扫描结果导出与资源管理器右键集成。",
+  "category": "硬盘工具",
+  "tags": ["磁盘占用", "文件扫描", "硬盘工具"],
+  "launchTarget": "treesize",
+  "author": "HelloMinecraftGame",
+  "submittedAt": "2026-10-17T07:29:47.5400933+00:00",
+  "publisher": "JamSoftware",
+  "homepage": "https://www.jam-software.com/",
+  "icon": "icon.png",
+  "downloadUrl": "https://www.jam-software.com/treesize"
+}

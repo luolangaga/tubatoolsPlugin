@@ -1,14 +1,18 @@
 {
-  "id": "360\u9A71\u52A8\u5927\u5E08\u7EAF\u51C0\u7248",
-  "name": "360\u9A71\u52A8\u5927\u5E08\u7EAF\u51C0\u7248",
+  "id": "360驱动大师纯净版",
+  "name": "360驱动大师纯净版",
   "version": "1.0",
-  "description": "\u8FD9\u662F360\u9A71\u52A8\u5927\u5E08\u6CA1\u6709\u5E7F\u544A\u7684\u7248\u672C",
-  "category": "\u5176\u4ED6\u5DE5\u5177",
-  "publisher": null,
-  "tags": [],
-  "launchTarget": "360\u9A71\u52A8\u5927\u5E08\u7EAF\u51C0\u7248-2.0.0.2050--\u8272\u5355\u6587\u4EF6.exe",
+  "description": "360 驱动大师的去广告版本，保留驱动检测、一键安装、备份还原等核心功能，安装过程中不弹广告、不捆绑其他软件。",
+  "category": "其他工具",
+  "publisher": "360安全中心",
+  "tags": [
+    "驱动管理",
+    "硬件检测"
+  ],
+  "launchTarget": "360驱动大师纯净版-2.0.0.2050--色单文件.exe",
   "author": "luolangaga",
-  "submittedAt": "2026-09-04T16:56:10.8147722\u002B00:00",
-  "homepage": null,
-  "file": "360\u9A71\u52A8\u5927\u5E08\u7EAF\u51C0\u7248-2.0.0.2050--\u8272\u5355\u6587\u4EF6.zip"
+  "submittedAt": "2026-09-04T16:56:10.8147722+00:00",
+  "homepage": "https://driver.360.cn/",
+  "file": "360驱动大师纯净版-2.0.0.2050--色单文件.zip",
+  "icon": "icon.png"
 }

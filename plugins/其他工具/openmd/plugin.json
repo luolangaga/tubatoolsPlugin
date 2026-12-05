@@ -1,0 +1,18 @@
+{
+  "id": "openmd",
+  "name": "OpenMD",
+  "version": "1.0.2",
+  "description": "小木流开发的第二款桌面端软件，本地优先的Markdown阅读器-为阅读\r而生，快速、干净、无干扰。",
+  "category": "其他工具",
+  "publisher": "木流",
+  "tags": [
+    "OpenMD",
+    "MarkDown阅读器"
+  ],
+  "launchTarget": "OpenMD_1.0.2_Windows_x86_64.exe",
+  "author": "MuLiuSaMa",
+  "submittedAt": "2026-10-04T13:42:02.5812312+00:00",
+  "homepage": "https://openmd.nexbox.cn",
+  "downloadUrl": "https://gitcode.com/MuLiuSaMa/OpenMD/releases/download/v1.0.2/OpenMD_1.0.2_Windows_x86_64.exe",
+  "icon": "favicon.ico"
+}

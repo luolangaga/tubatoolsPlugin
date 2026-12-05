@@ -1,0 +1,19 @@
+{
+  "id": "custom-resolution-utility",
+  "name": "Custom Resolution Utility",
+  "version": "1.0",
+  "description": "CRU 用于读取并修改显示器的分辨率与刷新率设置，支持添加自定义分辨率、删除无用模式以及调整 FreeSync 等参数，AMD / NVIDIA 显卡均可使用。",
+  "category": "显示器工具",
+  "tags": [
+    "显示器",
+    "分辨率",
+    "显卡"
+  ],
+  "launchTarget": "download",
+  "author": "NickSheeran",
+  "submittedAt": "2026-10-26T10:20:00.4213682+00:00",
+  "icon": "cropped-custom-resolution-utility-logo.png",
+  "downloadUrl": "https://customresolutionutility.dev/download/",
+  "publisher": "ToastyX",
+  "homepage": "https://customresolutionutility.dev/"
+}

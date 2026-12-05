@@ -1,0 +1,21 @@
+{
+  "id": "motrix",
+  "name": "Motrix",
+  "version": "2.3.0",
+  "description": "开源跨平台下载管理器，内置 Aria2 引擎，支持 HTTP、FTP、BT 与磁力链接，最多 10 个任务并行、单任务 64 线程，可配合浏览器扩展使用。",
+  "category": "其他工具",
+  "tags": [
+    "下载工具",
+    "开源",
+    "Aria2",
+    "磁力下载",
+    "浏览器扩展"
+  ],
+  "launchTarget": "Motrix-Setup-2.3.0.exe",
+  "author": "Lijixuan11",
+  "submittedAt": "2026-11-08T06:44:28.0180473+00:00",
+  "publisher": "agalwood",
+  "homepage": "https://motrix.app/",
+  "downloadUrl": "https://dl.motrix.app/releases/Motrix-Setup-2.3.0.exe",
+  "icon": "icon.png"
+}

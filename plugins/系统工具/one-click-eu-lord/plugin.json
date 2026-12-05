@@ -1,0 +1,19 @@
+{
+  "id": "one-click-eu-lord",
+  "name": "one-click-eu-lord",
+  "version": "2.01",
+  "description": "一键把 Windows 11 切换到爱尔兰（欧盟 / EEA）区域策略，获得 DMA 相关权益，重装或系统更新后仍可保持。",
+  "category": "系统工具",
+  "tags": [
+    "系统优化",
+    "地区设置",
+    "Windows 11"
+  ],
+  "launchTarget": "one-click-eu-lord",
+  "author": "Lz0727",
+  "submittedAt": "2026-10-31T13:20:44.1603965+00:00",
+  "publisher": "PZW152",
+  "homepage": "https://github.com/PZW152/one-click-eu-lord",
+  "downloadUrl": "https://github.com/PZW152/one-click-eu-lord",
+  "icon": "icon.png"
+}
