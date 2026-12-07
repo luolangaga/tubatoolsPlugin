@@ -1,0 +1,23 @@
+{
+  "id": "snow-shot",
+  "name": "Snow Shot",
+  "version": "1.0",
+  "description": "\u514D\u8D39\u5F00\u6E90\u622A\u56FE\u8F6F\u4EF6\uFF0C\u652F\u6301\u622A\u56FE\u6807\u6CE8\u3001\u6EDA\u52A8\u957F\u622A\u56FE\u3001\u79BB\u7EBF OCR\u3001\u8D34\u56FE\u4E0E\u5F55\u5C4F\u3002",
+  "category": "\u5176\u4ED6\u5DE5\u5177",
+  "tags": [
+    "\u6548\u7387",
+    "\u622A\u56FE",
+    "\u6807\u6CE8"
+  ],
+  "author": "mg-chao",
+  "submittedAt": "2026-12-03T08:40:15.8778873\u002B00:00",
+  "publisher": "mg-chao",
+  "homepage": "https://snowshot.top/zh/index.html",
+  "icon": "snow-shot.png",
+  "downloadUrl": "https://github.com/mg-chao/snow-shot",
+  "downloadFilter": "*windows-x64-online.exe",
+  "launch": {
+    "x64": "snow-shot",
+    "x86": "snow-shot"
+  }
+}
