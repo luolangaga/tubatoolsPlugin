@@ -1,0 +1,24 @@
+{
+  "id": "meowcode",
+  "name": "MeowCode",
+  "version": "1.6",
+  "description": "MeowCode \u662F\u4E00\u4E2A\u300C\u67B6\u6784\u53EF\u81EA\u7531\u4FEE\u6539\u300D\u7684\u672C\u5730\u7F16\u7A0B Agent \u684C\u9762\u5E94\u7528\uFF0C\u5185\u6838\u4E0E UI \u89E3\u8026\u3001\u652F\u6301\u591A\u6A21\u578B\u63A5\u5165\u4E0E\u591A Agent \u7F16\u6392\u3001\u672C\u5730\u4F18\u5148\u4FDD\u62A4\u9690\u79C1\u3002",
+  "category": "\u5176\u4ED6\u5DE5\u5177",
+  "tags": [
+    "AI",
+    "VibeCoding",
+    "Agent",
+    "aiagent",
+    "MeowCode"
+  ],
+  "author": "MuLiuSaMa",
+  "submittedAt": "2026-12-11T16:45:17.8667645\u002B00:00",
+  "publisher": "\u6728\u6D41",
+  "homepage": "https://meowcode.cn",
+  "icon": "MeowCode-1.6.0-setup.png",
+  "downloadUrl": "https://atomgit.com/MuLiuSaMa/MeowCode/releases/download/v1.6.0/MeowCode-1.6.0-setup.exe",
+  "launch": {
+    "x64": "MeowCode-1.6.0-setup.exe",
+    "x86": "MeowCode-1.6.0-setup.exe"
+  }
+}
