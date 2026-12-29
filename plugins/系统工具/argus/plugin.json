@@ -1,0 +1,23 @@
+{
+  "id": "argus",
+  "name": "Argus",
+  "version": "0.9.1",
+  "description": "Rust\u002BGPUI \u7F16\u5199\u7684\u73B0\u4EE3\u4EFB\u52A1\u7BA1\u7406\u5668\uFF0C\u754C\u9762\u7531 GPU \u7ED8\u5236\u3001\u8DDF\u968F Windows \u4E3B\u9898\uFF0C\u6027\u80FD\u66F2\u7EBF\u6309\u663E\u793A\u5668\u5237\u65B0\u7387\u5E73\u6ED1\u5E73\u79FB\uFF08\u539F\u751F\u4EFB\u52A1\u7BA1\u7406\u5668\u6BCF\u6B21\u5237\u65B0\u8DF3\u4E00\u683C\uFF09\u3002\u76F8\u6BD4\u7CFB\u7EDF\u81EA\u5E26\uFF0C\u591A\u4E86\u6309\u7AEF\u53E3\u67E5\u5360\u7528\u8FDB\u7A0B\u3001\u62D6\u6587\u4EF6\u67E5\u5360\u7528\u3001\u8FDB\u7A0B\u6811\u89C6\u56FE\u3001\u6BCF\u8FDB\u7A0B\u8BFB\u5199\u901F\u7387\u5206\u5217\u3002\u5F00\u6E90\u514D\u8D39\uFF0C\u53EF\u5728\u8BBE\u7F6E\u4E2D\u5F00\u542F\u66FF\u6362\u539F\u751F\u4EFB\u52A1\u7BA1\u7406\u5668\u3002",
+  "category": "\u7CFB\u7EDF\u5DE5\u5177",
+  "tags": [
+    "\u4EFB\u52A1\u7BA1\u7406\u5668",
+    "\u8FDB\u7A0B\u7BA1\u7406",
+    "\u7CFB\u7EDF\u76D1\u63A7",
+    "\u5F00\u6E90"
+  ],
+  "author": "a688682024-sketch",
+  "submittedAt": "2026-12-20T01:46:41.3794395\u002B00:00",
+  "publisher": "Ray-lea",
+  "homepage": "https://argustask.com",
+  "icon": "argus.ico",
+  "downloadUrl": "https://dl.argustask.com/v0.9.1/Argus_0.9.1_x64-setup.exe",
+  "launch": {
+    "x64": "Argus_0.9.1_x64-setup.exe",
+    "x86": "Argus_0.9.1_x64-setup.exe"
+  }
+}
